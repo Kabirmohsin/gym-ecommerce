@@ -1,0 +1,40 @@
+.navbar {
+  padding-top: 0.2rem !important;
+  padding-bottom: 0.2rem !important;
+  font-size: 0.85rem;
+  height: 40px;
+}
+
+.navbar-brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0;
+  line-height: 40px;
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;  /* Added: vertically center nav items */
+}
+
+.navbar-nav .nav-item {
+  display: flex;
+  align-items: center;  /* Added: vertically center each nav item */
+}
+
+.navbar-nav .nav-link {
+  padding-top: 0.2rem !important;
+  padding-bottom: 0.2rem !important;
+  line-height: 40px;
+  font-size: 0.85rem;
+}
+
+.btn-sm {
+  padding: 0.15rem 0.4rem !important;
+  font-size: 0.8rem !important;
+  line-height: 1.2;
+  display: flex;          /* Added */
+  align-items: center;    /* Added to vertically center button text */
+  margin-left: 10px;      /* Added some space from other items */
+  height: 28px;           /* Optional: make button height consistent */
+}

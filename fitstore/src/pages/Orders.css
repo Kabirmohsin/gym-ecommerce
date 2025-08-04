@@ -1,0 +1,34 @@
+.orders-container {
+  position: relative;
+  width: 100vw;           /* Full viewport width */
+  min-height: 100vh;      /* Full viewport height */
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+
+  /* Background image styling */
+  background: url('https://www.shutterstock.com/image-photo/barbell-fitness-training-gym-sports-600nw-2139742761.jpg') no-repeat center center;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+.orders-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(102, 126, 234, 0.75); /* blue overlay for contrast */
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.orders-content {
+  position: relative;
+  z-index: 1;              /* place above the overlay */
+  max-width: 900px;        /* limit content width */
+  margin: 0 auto;          /* center horizontally */
+  background: rgba(255, 255, 255, 0.85); /* white translucent background */
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}

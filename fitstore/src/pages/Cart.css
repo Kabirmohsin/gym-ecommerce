@@ -1,0 +1,27 @@
+.cart-container {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZFMlhtkwkpaSOn0sZNZDQEzdJwKn-VAed0w&s");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+.cart-overlay {
+  background-color: rgba(0, 0, 0, 0.75); /* Black shadow */
+  min-height: 100vh;
+  padding-top: 60px;
+}
+
+.cart-item-image {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+}
